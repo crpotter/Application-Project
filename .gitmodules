@@ -1,0 +1,6 @@
+[submodule "MortgageApplication"]
+	path = MortgageApplication
+	url = git@github.com:TestSMPO/MortgageApplication.git
+[submodule "dbb-pipeline"]
+	path = dbb-pipeline
+	url = git@github.com:crpotter/dbb-pipeline.git
