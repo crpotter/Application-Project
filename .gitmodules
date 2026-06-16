@@ -4,3 +4,6 @@
 [submodule "dbb-pipeline"]
 	path = dbb-pipeline
 	url = git@github.com:crpotter/dbb-pipeline.git
+[submodule "poc-workspace"]
+	path = poc-workspace
+	url = https://github.com/crpotter/poc-workspace.git
